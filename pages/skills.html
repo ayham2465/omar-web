@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المهارات | عمر العدوان</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-name">عمر</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html" class="nav-link"><span>01.</span> الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link"><span>02.</span> عني</a></li>
+                <li><a href="skills.html" class="nav-link active"><span>03.</span> المهارات</a></li>
+                <li><a href="projects.html" class="nav-link"><span>04.</span> المشاريع</a></li>
+                <li><a href="experience.html" class="nav-link"><span>05.</span> الخبرات</a></li>
+                <li><a href="contact.html" class="nav-link"><span>06.</span> تواصل</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle"><i class="fas fa-sun"></i></button>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <div class="hamburger"><span></span><span></span><span></span></div>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-main">
+        <section class="skills-page section">
+            <div class="container">
+                <div class="page-header">
+                    <span class="page-num">03</span>
+                    <h1 class="page-title">المهارات التقنية</h1>
+                    <p class="page-subtitle">التقنيات والأدوات التي أتقنها وأطورها باستمرار</p>
+                </div>
+
+                <div class="skills-layout">
+                    <div class="skills-main">
+                        <div class="skill-group">
+                            <div class="group-header">
+                                <div class="group-icon"><i class="fas fa-laptop-code"></i></div>
+                                <h3>تطوير الواجهات الأمامية</h3>
+                            </div>
+                            <div class="skill-items">
+                                <div class="skill-item" data-skill="HTML5" data-level="98">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <defs><linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#6366f1"/><stop offset="100%" style="stop-color:#06b6d4"/></linearGradient></defs>
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-html5"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">HTML5</span>
+                                </div>
+                                <div class="skill-item" data-skill="CSS3" data-level="95">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-css3-alt"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">CSS3</span>
+                                </div>
+                                <div class="skill-item" data-skill="JavaScript" data-level="92">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-js"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">JavaScript</span>
+                                </div>
+                                <div class="skill-item" data-skill="React" data-level="85">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-react"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">React</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <div class="group-header">
+                                <div class="group-icon"><i class="fas fa-server"></i></div>
+                                <h3>تطوير الخلفية & البيانات</h3>
+                            </div>
+                            <div class="skill-items">
+                                <div class="skill-item" data-skill="Node.js" data-level="80">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-node-js"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">Node.js</span>
+                                </div>
+                                <div class="skill-item" data-skill="Python" data-level="88">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-python"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">Python</span>
+                                </div>
+                                <div class="skill-item" data-skill="SQL" data-level="82">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fas fa-database"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">SQL</span>
+                                </div>
+                                <div class="skill-item" data-skill="MongoDB" data-level="75">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fas fa-leaf"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">MongoDB</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <div class="group-header">
+                                <div class="group-icon"><i class="fas fa-tools"></i></div>
+                                <h3>الأدوات & DevOps</h3>
+                            </div>
+                            <div class="skill-items">
+                                <div class="skill-item" data-skill="Git" data-level="90">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-git-alt"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">Git</span>
+                                </div>
+                                <div class="skill-item" data-skill="Docker" data-level="70">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-docker"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">Docker</span>
+                                </div>
+                                <div class="skill-item" data-skill="Linux" data-level="78">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-linux"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">Linux</span>
+                                </div>
+                                <div class="skill-item" data-skill="AWS" data-level="65">
+                                    <div class="skill-circle">
+                                        <svg viewBox="0 0 100 100">
+                                            <circle class="circle-bg" cx="50" cy="50" r="45"/>
+                                            <circle class="circle-progress" cx="50" cy="50" r="45" stroke="url(#grad1)"/>
+                                        </svg>
+                                        <div class="circle-content"><i class="fab fa-aws"></i><span class="circle-percent">0%</span></div>
+                                    </div>
+                                    <span class="skill-label">AWS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-sidebar">
+                        <div class="tech-cloud">
+                            <h4>التقنيات التي أستخدمها</h4>
+                            <div class="cloud-tags">
+                                <span class="cloud-tag large">React</span>
+                                <span class="cloud-tag">TypeScript</span>
+                                <span class="cloud-tag large">Node.js</span>
+                                <span class="cloud-tag">Express</span>
+                                <span class="cloud-tag">Git</span>
+                                <span class="cloud-tag large">Docker</span>
+                                <span class="cloud-tag">AWS</span>
+                                <span class="cloud-tag">Linux</span>
+                                <span class="cloud-tag large">Python</span>
+                                <span class="cloud-tag">Figma</span>
+                                <span class="cloud-tag">REST API</span>
+                                <span class="cloud-tag">GraphQL</span>
+                                <span class="cloud-tag">Firebase</span>
+                                <span class="cloud-tag">Tailwind</span>
+                                <span class="cloud-tag">Next.js</span>
+                                <span class="cloud-tag">Prisma</span>
+                            </div>
+                        </div>
+                        <div class="cert-badges">
+                            <h4>الشهادات المعتمدة</h4>
+                            <div class="badge-list">
+                                <div class="cert-badge">
+                                    <i class="fab fa-aws"></i>
+                                    <span>AWS Cloud Practitioner</span>
+                                </div>
+                                <div class="cert-badge">
+                                    <i class="fab fa-microsoft"></i>
+                                    <span>Azure Fundamentals</span>
+                                </div>
+                                <div class="cert-badge">
+                                    <i class="fab fa-google"></i>
+                                    <span>Google IT Support</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-waves">
+            <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+                <path fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo"><span class="logo-bracket">&lt;</span><span>عمر</span><span class="logo-bracket">/&gt;</span></div>
+                    <p>طالب هندسة البرمجيات | مطور Full-Stack | أردني 🇯🇴</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <a href="../index.html">الرئيسية</a>
+                    <a href="about.html">عني</a>
+                    <a href="skills.html">المهارات</a>
+                    <a href="projects.html">المشاريع</a>
+                </div>
+                <div class="footer-links">
+                    <h4>المشاريع</h4>
+                    <a href="projects.html">SmartShop Jo</a>
+                    <a href="projects.html">ArabiBot</a>
+                    <a href="projects.html">Sehati App</a>
+                    <a href="projects.html">EduJo</a>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك للحصول على آخر التحديثات</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 عمر العدوان. جميع الحقوق محفوظة.</p>
+                <p class="made-with">صنع بـ <i class="fas fa-heart"></i> و <i class="fas fa-coffee"></i> في <span class="jordan-flag">🇯🇴</span> الأردن</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/main.js"></script>
+</body>
+</html>

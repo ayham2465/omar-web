@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معي | عمر العدوان</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-name">عمر</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html" class="nav-link"><span>01.</span> الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link"><span>02.</span> عني</a></li>
+                <li><a href="skills.html" class="nav-link"><span>03.</span> المهارات</a></li>
+                <li><a href="projects.html" class="nav-link"><span>04.</span> المشاريع</a></li>
+                <li><a href="experience.html" class="nav-link"><span>05.</span> الخبرات</a></li>
+                <li><a href="contact.html" class="nav-link active"><span>06.</span> تواصل</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle"><i class="fas fa-sun"></i></button>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <div class="hamburger"><span></span><span></span><span></span></div>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-main">
+        <section class="contact-page section">
+            <div class="container">
+                <div class="page-header">
+                    <span class="page-num">06</span>
+                    <h1 class="page-title">تواصل معي</h1>
+                    <p class="page-subtitle">لنبدأ شيئاً رائعاً معاً!</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-intro">
+                            <h3>لنبدأ شيئاً رائعاً معاً! 🚀</h3>
+                            <p>أنا متاح للعمل الحر، المشاريع التعاونية، وفرص العمل التقنية. سواء كان لديك فكرة تطبيق، مشروع ويب، أو تحدي تقني - أنا هنا!</p>
+                        </div>
+                        <div class="contact-cards">
+                            <div class="info-card">
+                                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="info-content">
+                                    <h4>البريد الإلكتروني</h4>
+                                    <p>omar.aldwan@email.com</p>
+                                    <a href="mailto:omar.aldwan@email.com" class="info-link">إرسال بريد <i class="fas fa-arrow-left"></i></a>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div class="info-content">
+                                    <h4>الهاتف</h4>
+                                    <p>+962 79 123 4567</p>
+                                    <a href="tel:+962791234567" class="info-link">اتصل الآن <i class="fas fa-arrow-left"></i></a>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="info-content">
+                                    <h4>الموقع</h4>
+                                    <p>إربد، المملكة الأردنية الهاشمية</p>
+                                    <span class="info-badge">متاح للعمل عن بعد 🌍</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-social">
+                            <h4>تابعني</h4>
+                            <div class="social-grid">
+                                <a href="#" class="social-box github"><i class="fab fa-github"></i><span>GitHub</span></a>
+                                <a href="#" class="social-box linkedin"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+                                <a href="#" class="social-box twitter"><i class="fab fa-twitter"></i><span>Twitter</span></a>
+                                <a href="#" class="social-box instagram"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+                                <a href="#" class="social-box discord"><i class="fab fa-discord"></i><span>Discord</span></a>
+                                <a href="#" class="social-box youtube"><i class="fab fa-youtube"></i><span>YouTube</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-header">
+                                <h3>أرسل رسالة</h3>
+                                <p>أرد عليك في أقل من 24 ساعة!</p>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">الاسم الكامل *</label>
+                                    <div class="input-wrap">
+                                        <i class="fas fa-user"></i>
+                                        <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">البريد الإلكتروني *</label>
+                                    <div class="input-wrap">
+                                        <i class="fas fa-envelope"></i>
+                                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">الموضوع *</label>
+                                <div class="input-wrap">
+                                    <i class="fas fa-tag"></i>
+                                    <select id="subject" name="subject" required>
+                                        <option value="">اختر الموضوع</option>
+                                        <option value="project">مشروع جديد 💡</option>
+                                        <option value="job">فرصة عمل 💼</option>
+                                        <option value="collab">تعاون 🤝</option>
+                                        <option value="consult">استشارة تقنية 🧠</option>
+                                        <option value="other">أخرى</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">الرسالة *</label>
+                                <div class="input-wrap textarea-wrap">
+                                    <i class="fas fa-comment-alt"></i>
+                                    <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك بالتفصيل..." required></textarea>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                                <span class="btn-text"><i class="fas fa-paper-plane"></i> إرسال الرسالة</span>
+                                <span class="btn-loader"><i class="fas fa-spinner fa-spin"></i> جاري الإرسال...</span>
+                                <span class="btn-success"><i class="fas fa-check-circle"></i> تم الإرسال!</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-waves">
+            <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+                <path fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo"><span class="logo-bracket">&lt;</span><span>عمر</span><span class="logo-bracket">/&gt;</span></div>
+                    <p>طالب هندسة البرمجيات | مطور Full-Stack | أردني 🇯🇴</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <a href="../index.html">الرئيسية</a>
+                    <a href="about.html">عني</a>
+                    <a href="skills.html">المهارات</a>
+                    <a href="projects.html">المشاريع</a>
+                </div>
+                <div class="footer-links">
+                    <h4>المشاريع</h4>
+                    <a href="projects.html">SmartShop Jo</a>
+                    <a href="projects.html">ArabiBot</a>
+                    <a href="projects.html">Sehati App</a>
+                    <a href="projects.html">EduJo</a>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك للحصول على آخر التحديثات</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 عمر العدوان. جميع الحقوق محفوظة.</p>
+                <p class="made-with">صنع بـ <i class="fas fa-heart"></i> و <i class="fas fa-coffee"></i> في <span class="jordan-flag">🇯🇴</span> الأردن</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/main.js"></script>
+</body>
+</html>

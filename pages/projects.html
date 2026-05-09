@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المشاريع | عمر العدوان</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-name">عمر</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html" class="nav-link"><span>01.</span> الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link"><span>02.</span> عني</a></li>
+                <li><a href="skills.html" class="nav-link"><span>03.</span> المهارات</a></li>
+                <li><a href="projects.html" class="nav-link active"><span>04.</span> المشاريع</a></li>
+                <li><a href="experience.html" class="nav-link"><span>05.</span> الخبرات</a></li>
+                <li><a href="contact.html" class="nav-link"><span>06.</span> تواصل</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle"><i class="fas fa-sun"></i></button>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <div class="hamburger"><span></span><span></span><span></span></div>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-main">
+        <section class="projects-page section">
+            <div class="container">
+                <div class="page-header">
+                    <span class="page-num">04</span>
+                    <h1 class="page-title">المشاريع المميزة</h1>
+                    <p class="page-subtitle">بعض المشاريع التي قمت بتطويرها</p>
+                </div>
+
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all"><i class="fas fa-th"></i> الكل</button>
+                    <button class="filter-btn" data-filter="web"><i class="fas fa-globe"></i> ويب</button>
+                    <button class="filter-btn" data-filter="mobile"><i class="fas fa-mobile-alt"></i> موبايل</button>
+                    <button class="filter-btn" data-filter="ai"><i class="fas fa-brain"></i> ذكاء اصطناعي</button>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card featured" data-category="web">
+                        <div class="project-visual">
+                            <div class="project-img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"><i class="fas fa-shopping-bag"></i></div>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-btn primary"><i class="fas fa-external-link-alt"></i><span>عرض المشروع</span></a>
+                                    <a href="#" class="project-btn secondary"><i class="fab fa-github"></i><span>الكود</span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">تجارة إلكترونية</span>
+                                <span class="project-status live"><i class="fas fa-circle"></i> Live</span>
+                            </div>
+                            <h3 class="project-title">SmartShop Jo</h3>
+                            <p class="project-desc">منصة تجارة إلكترونية متكاملة للسوق الأردني مع دفع إلكتروني، تتبع الطلبات، ولوحة تحكم ذكية.</p>
+                            <div class="project-tech"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span><span>Socket.io</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="ai">
+                        <div class="project-visual">
+                            <div class="project-img" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);"><i class="fas fa-robot"></i></div>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-btn primary"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" class="project-btn secondary"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta"><span class="project-category">ذكاء اصطناعي</span></div>
+                            <h3 class="project-title">ArabiBot</h3>
+                            <p class="project-desc">مساعد ذكي يفهم اللهجة الأردنية والعربية العامية باستخدام NLP ونماذج اللغة العربية.</p>
+                            <div class="project-tech"><span>Python</span><span>TensorFlow</span><span>FastAPI</span><span>NLTK</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="mobile">
+                        <div class="project-visual">
+                            <div class="project-img" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"><i class="fas fa-heartbeat"></i></div>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-btn primary"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" class="project-btn secondary"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta"><span class="project-category">صحة</span></div>
+                            <h3 class="project-title">Sehati App</h3>
+                            <p class="project-desc">تطبيق صحة نفسية للشباب الأردني مع جلسات استشارية افتراضية وتتبع المزاج.</p>
+                            <div class="project-tech"><span>React Native</span><span>Firebase</span><span>Node.js</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <div class="project-visual">
+                            <div class="project-img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"><i class="fas fa-graduation-cap"></i></div>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-btn primary"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" class="project-btn secondary"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta"><span class="project-category">تعليم</span></div>
+                            <h3 class="project-title">EduJo</h3>
+                            <p class="project-desc">منصة تعليم إلكتروني للطلاب الأردنيين مع دروس تفاعلية واختبارات ذكية.</p>
+                            <div class="project-tech"><span>Next.js</span><span>Prisma</span><span>PostgreSQL</span><span>Tailwind</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="ai">
+                        <div class="project-visual">
+                            <div class="project-img" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"><i class="fas fa-car"></i></div>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-btn primary"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" class="project-btn secondary"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta"><span class="project-category">نقل</span></div>
+                            <h3 class="project-title">TrafficAI</h3>
+                            <p class="project-desc">نظام ذكاء اصطناعي لتحليل حركة المرور في عمّان واقتراح مسارات بديلة.</p>
+                            <div class="project-tech"><span>Python</span><span>OpenCV</span><span>YOLO</span><span>Flask</span></div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <div class="project-visual">
+                            <div class="project-img" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"><i class="fas fa-hands-helping"></i></div>
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-btn primary"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" class="project-btn secondary"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta"><span class="project-category">مجتمعي</span></div>
+                            <h3 class="project-title">YadBeyad</h3>
+                            <p class="project-desc">منصة تطوعية إلكترونية تربط المتطوعين الأردنيين بالحملات الخيرية.</p>
+                            <div class="project-tech"><span>Vue.js</span><span>Laravel</span><span>MySQL</span><span>Pusher</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-waves">
+            <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+                <path fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo"><span class="logo-bracket">&lt;</span><span>عمر</span><span class="logo-bracket">/&gt;</span></div>
+                    <p>طالب هندسة البرمجيات | مطور Full-Stack | أردني 🇯🇴</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <a href="../index.html">الرئيسية</a>
+                    <a href="about.html">عني</a>
+                    <a href="skills.html">المهارات</a>
+                    <a href="projects.html">المشاريع</a>
+                </div>
+                <div class="footer-links">
+                    <h4>المشاريع</h4>
+                    <a href="projects.html">SmartShop Jo</a>
+                    <a href="projects.html">ArabiBot</a>
+                    <a href="projects.html">Sehati App</a>
+                    <a href="projects.html">EduJo</a>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك للحصول على آخر التحديثات</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 عمر العدوان. جميع الحقوق محفوظة.</p>
+                <p class="made-with">صنع بـ <i class="fas fa-heart"></i> و <i class="fas fa-coffee"></i> في <span class="jordan-flag">🇯🇴</span> الأردن</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/main.js"></script>
+</body>
+</html>
